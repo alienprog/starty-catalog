@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starty Shop</title><link rel="icon" href="./assets/starty-coin-2d.png">
+<link rel="stylesheet" href="./style.css"><script defer src="./catalog.js"></script></head>
+<body><header class="site-header"><div class="header-inner">
+<a href="./" class="logo"><img src="./assets/starty-shop-logo-v3.png" alt="Starty Shop"></a>
+<a href="#catalog" class="button secondary">К наградам</a></div></header>
+<main><section class="student-hero guest-hero"><div class="hero-copy"><span class="kicker light">STARTY SHOP</span>
+<h1>Учись. Зарабатывай.<br><em>Выбирай награды.</em></h1>
+<p>Зарабатывай стартикоины на занятиях и выбирай награды из каталога.</p>
+<a class="button primary" href="#catalog">Смотреть каталог</a></div>
+<div class="hero-mascot"><img class="hero-robot" src="./assets/starty-robot-coin-3d-v2.png" alt="Робот Starty со стартикоином"></div></section>
+<section class="catalog" id="catalog"><div class="catalog-head"><h2>Каталог наград</h2>
+<input type="search" aria-label="Найти награду" placeholder="Найти награду" hidden></div>
+<p id="availability">Цены предварительные. Вход и заказы временно недоступны.</p>
+<div class="chips" hidden><button class="chip" aria-pressed="true">Все</button>
+<button class="chip" aria-pressed="false">Майнкрафт</button>
+<button class="chip" aria-pressed="false">Развивающие</button>
+<button class="chip" aria-pressed="false">Книги</button>
+<button class="chip" aria-pressed="false">Сладости</button>
+<button class="chip" aria-pressed="false">Roblox</button>
+<button class="chip" aria-pressed="false">Гаджеты</button></div>
+<p role="status"></p><div class="product-grid"><article class="product-card" id="minecraft-stickers" data-category="Майнкрафт">
+<div class="product-visual pixel"><img loading="lazy" decoding="async" class="product-image" src="./assets/catalog/minecraft-stickers.webp" alt="Стикеры Майнкрафт"></div>
+<div class="product-content"><h3>Стикеры Майнкрафт</h3><p>Набор пиксельных наклеек для тетрадей, телефона и ноутбука.</p><div class="price"><span class="coin small" aria-hidden="true"></span><strong>15</strong> <small>стартикоинов</small></div></div></article>
+<article class="product-card" id="minecraft-notebook" data-category="Майнкрафт">
+<div class="product-visual pixel"><img loading="lazy" decoding="async" class="product-image" src="./assets/catalog/minecraft-notebook.webp" alt="Блокнот Майнкрафт"></div>
+<div class="product-content"><h3>Блокнот Майнкрафт</h3><p>Для идей, заметок, рисунков и игровых планов.</p><div class="price"><span class="coin small" aria-hidden="true"></span><strong>20</strong> <small>стартикоинов</small></div></div></article>
+<article class="product-card" id="minecraft-pencil-case" data-category="Майнкрафт">
+<div class="product-visual pixel"><img loading="lazy" decoding="async" class="product-image" src="./assets/catalog/minecraft-pencil-case.webp" alt="Пенал Майнкрафт"></div>
+<div class="product-content"><h3>Пенал Майнкрафт</h3><p>Вместительный школьный пенал в любимом игровом стиле.</p><div class="price"><span class="coin small" aria-hidden="true"></span><strong>55</strong> <small>стартикоинов</small></div></div></article>
+<article class="product-card" id="creeper-night-light" data-category="Майнкрафт">
+<div class="product-visual pixel"><img loading="lazy" decoding="async" class="product-image" src="./assets/catalog/creeper-night-light.webp" alt="Ночник «Голова Крипера»"></div>
+<div class="product-content"><h3>Ночник «Голова Крипера»</h3><p>Мягкий свет для уютной комнаты и вечерних приключений.</p><div class="price"><span class="coin small" aria-hidden="true"></span><strong>80</strong> <small>стартикоинов</small></div></div></article>
+<article class="product-card" id="creeper-plush" data-category="Майнкрафт">
+<div class="product-visual pixel"><img loading="lazy" decoding="async" class="product-image" src="./assets/catalog/creeper-plush.webp" alt="Мягкая игрушка Крипер"></div>
+<div class="product-content"><h3>Мягкая игрушка Крипер</h3><p>Большой мягкий Крипер для коллекции и игр.</p><div class="price"><span class="coin small" aria-hidden="true"></span><strong>100</strong> <small>стартикоинов</small></div></div></article>
+<article class="product-card" id="minecraft-plush-choice" data-category="Майнкрафт">
+<div class="product-visual pixel"><img loading="lazy" decoding="async" class="product-image" src="./assets/catalog/minecraft-plush-choice.png" alt="Мягкая игрушка на выбор"></div>
+<div class="product-content"><h3>Мягкая игрушка на выбор</h3><p>Выбери любимого героя – Крипера, Стива, аксолотля или Эндермена.</p><div class="price"><span class="coin small" aria-hidden="true"></span><strong>90</strong> <small>стартикоинов</small></div></div></article>
+<article class="product-card" id="minecraft-flask-light" data-category="Майнкрафт">
+<div class="product-visual pixel"><img loading="lazy" decoding="async" class="product-image" src="./assets/catalog/minecraft-flask-light.webp" alt="Ночник-колба Майнкрафт"></div>
+<div class="product-content"><h3>Ночник-колба Майнкрафт</h3><p>Атмосферный настольный светильник в игровом стиле.</p><div class="price"><span class="coin small" aria-hidden="true"></span><strong>75</strong> <small>стартикоинов</small></div></div></article>
+<article class="product-card" id="minecraft-sword" data-category="Майнкрафт">
+<div class="product-visual pixel"><img loading="lazy" decoding="async" class="product-image" src="./assets/catalog/minecraft-sword.webp" alt="Меч Майнкрафт"></div>
+<div class="product-content"><h3>Меч Майнкрафт</h3><p>Пиксельный меч для костюма, игр и фотосессий.</p><div class="price"><span class="coin small" aria-hidden="true"></span><strong>45</strong> <small>стартикоинов</small></div></div></article>
+<article class="product-card" id="creeper-mug" data-category="Майнкрафт">
+<div class="product-visual pixel"><img loading="lazy" decoding="async" class="product-image" src="./assets/catalog/creeper-mug.webp" alt="Кружка Крипер"></div>
+<div class="product-content"><h3>Кружка Крипер</h3><p>Яркая кружка с узнаваемым лицом Крипера.</p><div class="price"><span class="coin small" aria-hidden="true"></span><strong>60</strong> <small>стартикоинов</small></div></div></article>
+<article class="product-card" id="minecraft-tshirt" data-category="Майнкрафт">
+<div class="product-visual pixel"><img loading="lazy" decoding="async" class="product-image" src="./assets/catalog/minecraft-tshirt.webp" alt="Футболка Майнкрафт"></div>
+<div class="product-content"><h3>Футболка Майнкрафт</h3><p>Футболка с пиксельным принтом для юного игрока.</p><div class="price"><span class="coin small" aria-hidden="true"></span><strong>70</strong> <small>стартикоинов</small></div></div></article>
+<article class="product-card" id="minecraft-village" data-category="Майнкрафт">
+<div class="product-visual pixel"><img loading="lazy" decoding="async" class="product-image" src="./assets/catalog/minecraft-village.webp" alt="Конструктор «Деревня»"></div>
+<div class="product-content"><h3>Конструктор «Деревня»</h3><p>Большой набор для сборки собственной деревни и приключений.</p><div class="price"><span class="coin small" aria-hidden="true"></span><strong>140</strong> <small>стартикоинов</small></div></div></article>
+<article class="product-card" id="minecraft-keychain" data-category="Майнкрафт">
+<div class="product-visual pixel"><img loading="lazy" decoding="async" class="product-image" src="./assets/catalog/minecraft-keychain.webp" alt="Брелок Майнкрафт"></div>
+<div class="product-content"><h3>Брелок Майнкрафт</h3><p>Компактный пиксельный брелок для ключей или рюкзака.</p><div class="price"><span class="coin small" aria-hidden="true"></span><strong>15</strong> <small>стартикоинов</small></div></div></article>
+<article class="product-card" id="minecraft-gloves" data-category="Майнкрафт">
+<div class="product-visual pixel"><img loading="lazy" decoding="async" class="product-image" src="./assets/catalog/minecraft-gloves.webp" alt="Сенсорные перчатки"></div>
+<div class="product-content"><h3>Сенсорные перчатки</h3><p>Тёплые перчатки, в которых можно пользоваться телефоном.</p><div class="price"><span class="coin small" aria-hidden="true"></span><strong>35</strong> <small>стартикоинов</small></div></div></article>
+<article class="product-card" id="minecraft-uno" data-category="Майнкрафт">
+<div class="product-visual pixel"><img loading="lazy" decoding="async" class="product-image" src="./assets/catalog/minecraft-uno.webp" alt="Майнкрафт Уно"></div>
+<div class="product-content"><h3>Майнкрафт Уно</h3><p>Быстрая карточная игра для компании и семейных вечеров.</p><div class="price"><span class="coin small" aria-hidden="true"></span><strong>30</strong> <small>стартикоинов</small></div></div></article>
+<article class="product-card" id="minecraft-glasses" data-category="Майнкрафт">
+<div class="product-visual pixel"><img loading="lazy" decoding="async" class="product-image" src="./assets/catalog/minecraft-glasses.webp" alt="Пиксельные очки"></div>
+<div class="product-content"><h3>Пиксельные очки</h3><p>Крутой аксессуар для праздника, фото и образа героя.</p><div class="price"><span class="coin small" aria-hidden="true"></span><strong>25</strong> <small>стартикоинов</small></div></div></article>
+<article class="product-card" id="minecraft-keycap" data-category="Майнкрафт">
+<div class="product-visual pixel"><img loading="lazy" decoding="async" class="product-image" src="./assets/catalog/minecraft-keycap.webp" alt="Брелок-кнопка Майнкрафт"></div>
+<div class="product-content"><h3>Брелок-кнопка Майнкрафт</h3><p>Светящаяся кнопка-антистресс для ключей и рюкзака.</p><div class="price"><span class="coin small" aria-hidden="true"></span><strong>15</strong> <small>стартикоинов</small></div></div></article>
+<article class="product-card" id="steve-figure" data-category="Майнкрафт">
+<div class="product-visual pixel"><img loading="lazy" decoding="async" class="product-image" src="./assets/catalog/steve-figure.webp" alt="Фигурка Стив"></div>
+<div class="product-content"><h3>Фигурка Стив</h3><p>Коллекционная фигурка главного героя игрового мира.</p><div class="price"><span class="coin small" aria-hidden="true"></span><strong>45</strong> <small>стартикоинов</small></div></div></article>
+<article class="product-card" id="verity-toy" data-category="Майнкрафт">
+<div class="product-visual pixel"><img loading="lazy" decoding="async" class="product-image" src="./assets/catalog/verity-toy.webp" alt="Игрушка Верити"></div>
+<div class="product-content"><h3>Игрушка Верити</h3><p>Коллекционная игрушка необычного персонажа Верити.</p><div class="price"><span class="coin small" aria-hidden="true"></span><strong>60</strong> <small>стартикоинов</small></div></div></article>
+<article class="product-card" id="verity-puzzle" data-category="Майнкрафт">
+<div class="product-visual pixel"><img loading="lazy" decoding="async" class="product-image" src="./assets/catalog/verity-puzzle.webp" alt="Головоломка Верити"></div>
+<div class="product-content"><h3>Головоломка Верити</h3><p>Фигурная головоломка, которая тренирует внимание и терпение.</p><div class="price"><span class="coin small" aria-hidden="true"></span><strong>50</strong> <small>стартикоинов</small></div></div></article>
+<article class="product-card" id="verity-keychain" data-category="Майнкрафт">
+<div class="product-visual pixel"><img loading="lazy" decoding="async" class="product-image" src="./assets/catalog/verity-keychain.webp" alt="Брелок Верити"></div>
+<div class="product-content"><h3>Брелок Верити</h3><p>Парный брелок с персонажем Верити.</p><div class="price"><span class="coin small" aria-hidden="true"></span><strong>20</strong> <small>стартикоинов</small></div></div></article>
+<article class="product-card" id="science-kit" data-category="Развивающие">
+<div class="product-visual aqua"><img loading="lazy" decoding="async" class="product-image" src="./assets/catalog/science-kit.webp" alt="Набор для опытов"></div>
+<div class="product-content"><h3>Набор для опытов</h3><p>Безопасные эксперименты, которые превращают науку в игру.</p><div class="price"><span class="coin small" aria-hidden="true"></span><strong>70</strong> <small>стартикоинов</small></div></div></article>
+<article class="product-card" id="rubiks-cube" data-category="Развивающие">
+<div class="product-visual aqua"><img loading="lazy" decoding="async" class="product-image" src="./assets/catalog/rubiks-cube.webp" alt="Кубик Рубика"></div>
+<div class="product-content"><h3>Кубик Рубика</h3><p>Классическая головоломка на скорость, память и логику.</p><div class="price"><span class="coin small" aria-hidden="true"></span><strong>30</strong> <small>стартикоинов</small></div></div></article>
+<article class="product-card" id="chess-set" data-category="Развивающие">
+<div class="product-visual aqua"><img loading="lazy" decoding="async" class="product-image" src="./assets/catalog/chess-set.webp" alt="Шахматы и шашки"></div>
+<div class="product-content"><h3>Шахматы и шашки</h3><p>Две стратегические игры в одном компактном наборе.</p><div class="price"><span class="coin small" aria-hidden="true"></span><strong>60</strong> <small>стартикоинов</small></div></div></article>
+<article class="product-card" id="book-minecraft-python" data-category="Книги">
+<div class="product-visual paper"><img loading="lazy" decoding="async" class="product-image" src="./assets/catalog/book-minecraft-python.webp" alt="Майнкрафт в Python"></div>
+<div class="product-content"><h3>Майнкрафт в Python</h3><p>Учимся программировать на Python через знакомый игровой мир.</p><div class="price"><span class="coin small" aria-hidden="true"></span><strong>65</strong> <small>стартикоинов</small></div></div></article>
+<article class="product-card" id="book-python" data-category="Книги">
+<div class="product-visual paper"><img loading="lazy" decoding="async" class="product-image" src="./assets/catalog/book-python.webp" alt="Книга по Python"></div>
+<div class="product-content"><h3>Книга по Python</h3><p>Понятное введение в Python с примерами и заданиями.</p><div class="price"><span class="coin small" aria-hidden="true"></span><strong>75</strong> <small>стартикоинов</small></div></div></article>
+<article class="product-card" id="book-gamedev" data-category="Книги">
+<div class="product-visual paper"><img loading="lazy" decoding="async" class="product-image" src="./assets/catalog/book-gamedev.webp" alt="GameDev с нуля"></div>
+<div class="product-content"><h3>GameDev с нуля</h3><p>Первые шаги в создании игр: от идеи до работающего проекта.</p><div class="price"><span class="coin small" aria-hidden="true"></span><strong>70</strong> <small>стартикоинов</small></div></div></article>
+<article class="product-card" id="book-programming-logic" data-category="Книги">
+<div class="product-visual paper"><img loading="lazy" decoding="async" class="product-image" src="./assets/catalog/book-programming-logic.webp" alt="Логика в программировании"></div>
+<div class="product-content"><h3>Логика в программировании</h3><p>Задачи, алгоритмы и упражнения для развития мышления.</p><div class="price"><span class="coin small" aria-hidden="true"></span><strong>60</strong> <small>стартикоинов</small></div></div></article>
+<article class="product-card" id="book-websites" data-category="Книги">
+<div class="product-visual paper"><img loading="lazy" decoding="async" class="product-image" src="./assets/catalog/book-websites.webp" alt="Книга по созданию сайтов"></div>
+<div class="product-content"><h3>Книга по созданию сайтов</h3><p>Практическое знакомство с HTML, CSS и разработкой сайтов.</p><div class="price"><span class="coin small" aria-hidden="true"></span><strong>70</strong> <small>стартикоинов</small></div></div></article>
+<article class="product-card" id="asia-sweet-box" data-category="Сладости">
+<div class="product-visual candy"><img loading="lazy" decoding="async" class="product-image" src="./assets/catalog/asia-sweet-box.webp" alt="Сладкий бокс «Азия»"></div>
+<div class="product-content"><h3>Сладкий бокс «Азия»</h3><p>Необычные азиатские сладости и снеки в одном наборе.</p><div class="price"><span class="coin small" aria-hidden="true"></span><strong>40</strong> <small>стартикоинов</small></div></div></article>
+<article class="product-card" id="minecraft-gift-box" data-category="Сладости">
+<div class="product-visual candy"><img loading="lazy" decoding="async" class="product-image" src="./assets/catalog/minecraft-gift-box.webp" alt="Подарочный бокс Майнкрафт"></div>
+<div class="product-content"><h3>Подарочный бокс Майнкрафт</h3><p>Тематический сюрприз-бокс для поклонника Майнкрафта.</p><div class="price"><span class="coin small" aria-hidden="true"></span><strong>70</strong> <small>стартикоинов</small></div></div></article>
+<article class="product-card" id="marmeladych" data-category="Сладости">
+<div class="product-visual candy"><img loading="lazy" decoding="async" class="product-image" src="./assets/catalog/marmeladych.webp" alt="Мармеладыч"></div>
+<div class="product-content"><h3>Мармеладыч</h3><p>Большой подарочный набор кислого жевательного мармелада.</p><div class="price"><span class="coin small" aria-hidden="true"></span><strong>90</strong> <small>стартикоинов</small></div></div></article>
+<article class="product-card" id="sugar-free-bars" data-category="Сладости">
+<div class="product-visual candy"><img loading="lazy" decoding="async" class="product-image" src="./assets/catalog/sugar-free-bars.webp" alt="Батончики без сахара"></div>
+<div class="product-content"><h3>Батончики без сахара</h3><p>Сладкий перекус без добавленного сахара.</p><div class="price"><span class="coin small" aria-hidden="true"></span><strong>30</strong> <small>стартикоинов</small></div></div></article>
+<article class="product-card" id="chupa-chups-set" data-category="Сладости">
+<div class="product-visual candy"><img loading="lazy" decoding="async" class="product-image" src="./assets/catalog/chupa-chups-set.webp" alt="Набор Chupa Chups"></div>
+<div class="product-content"><h3>Набор Chupa Chups</h3><p>Большой набор мини-леденцов с разными вкусами.</p><div class="price"><span class="coin small" aria-hidden="true"></span><strong>45</strong> <small>стартикоинов</small></div></div></article>
+<article class="product-card" id="dodo-pizza" data-category="Сладости">
+<div class="product-visual candy"><img loading="lazy" decoding="async" class="product-image" src="./assets/catalog/dodo-pizza.jpg" alt="Пицца «Додо»"></div>
+<div class="product-content"><h3>Пицца «Додо»</h3><p>Сертификат на пиццу – награда, которой можно поделиться.</p><div class="price"><span class="coin small" aria-hidden="true"></span><strong>100</strong> <small>стартикоинов</small></div></div></article>
+<article class="product-card" id="roblox-cube" data-category="Roblox">
+<div class="product-visual roblox"><img loading="lazy" decoding="async" class="product-image" src="./assets/catalog/roblox-cube.webp" alt="Кубик Рубика Roblox"></div>
+<div class="product-content"><h3>Кубик Рубика Roblox</h3><p>Тематическая головоломка-антистресс с героями Roblox.</p><div class="price"><span class="coin small" aria-hidden="true"></span><strong>35</strong> <small>стартикоинов</small></div></div></article>
+<article class="product-card" id="robux-500" data-category="Roblox">
+<div class="product-visual roblox"><img loading="lazy" decoding="async" class="product-image" src="./assets/catalog/robux-500.webp" alt="500 робуксов"></div>
+<div class="product-content"><h3>500 робуксов</h3><p>Карта пополнения игрового баланса примерно на 500 робуксов.</p><div class="price"><span class="coin small" aria-hidden="true"></span><strong>60</strong> <small>стартикоинов</small></div></div></article>
+<article class="product-card" id="roblox-figures" data-category="Roblox">
+<div class="product-visual roblox"><img loading="lazy" decoding="async" class="product-image" src="./assets/catalog/roblox-figures.webp" alt="Набор фигурок Roblox"></div>
+<div class="product-content"><h3>Набор фигурок Roblox</h3><p>Набор коллекционных персонажей для игр и своей истории.</p><div class="price"><span class="coin small" aria-hidden="true"></span><strong>70</strong> <small>стартикоинов</small></div></div></article>
+<article class="product-card" id="gamepad-flash-drive" data-category="Гаджеты">
+<div class="product-visual tech"><img loading="lazy" decoding="async" class="product-image" src="./assets/catalog/gamepad-flash-drive.webp" alt="Флешка «Геймпад»"></div>
+<div class="product-content"><h3>Флешка «Геймпад»</h3><p>USB-флешка в корпусе игрового контроллера.</p><div class="price"><span class="coin small" aria-hidden="true"></span><strong>65</strong> <small>стартикоинов</small></div></div></article>
+<article class="product-card" id="cat-flash-drive" data-category="Гаджеты">
+<div class="product-visual tech"><img loading="lazy" decoding="async" class="product-image" src="./assets/catalog/cat-flash-drive.webp" alt="Флешка «Кошка»"></div>
+<div class="product-content"><h3>Флешка «Кошка»</h3><p>Полезная флешка в милом фигурном корпусе.</p><div class="price"><span class="coin small" aria-hidden="true"></span><strong>65</strong> <small>стартикоинов</small></div></div></article>
+<article class="product-card" id="gaming-keyboard" data-category="Гаджеты">
+<div class="product-visual tech"><img loading="lazy" decoding="async" class="product-image" src="./assets/catalog/gaming-keyboard.webp" alt="Игровая клавиатура"></div>
+<div class="product-content"><h3>Игровая клавиатура</h3><p>Проводная игровая клавиатура с удобными клавишами.</p><div class="price"><span class="coin small" aria-hidden="true"></span><strong>120</strong> <small>стартикоинов</small></div></div></article>
+<article class="product-card" id="gaming-mouse" data-category="Гаджеты">
+<div class="product-visual tech"><img loading="lazy" decoding="async" class="product-image" src="./assets/catalog/gaming-mouse.webp" alt="Игровая мышь"></div>
+<div class="product-content"><h3>Игровая мышь</h3><p>Беспроводная игровая мышь с яркой подсветкой.</p><div class="price"><span class="coin small" aria-hidden="true"></span><strong>90</strong> <small>стартикоинов</small></div></div></article>
+<article class="product-card" id="gaming-headset" data-category="Гаджеты">
+<div class="product-visual tech"><img loading="lazy" decoding="async" class="product-image" src="./assets/catalog/gaming-headset.webp" alt="Игровые наушники"></div>
+<div class="product-content"><h3>Игровые наушники</h3><p>Полноразмерные наушники с микрофоном для игр и общения.</p><div class="price"><span class="coin small" aria-hidden="true"></span><strong>150</strong> <small>стартикоинов</small></div></div></article>
+<article class="product-card" id="rgb-mouse-pad" data-category="Гаджеты">
+<div class="product-visual tech"><img loading="lazy" decoding="async" class="product-image" src="./assets/catalog/rgb-mouse-pad.webp" alt="Коврик с подсветкой"></div>
+<div class="product-content"><h3>Коврик с подсветкой</h3><p>Большой игровой коврик с RGB-подсветкой по краям.</p><div class="price"><span class="coin small" aria-hidden="true"></span><strong>75</strong> <small>стартикоинов</small></div></div></article>
+<article class="product-card" id="minecraft-mouse-pad" data-category="Гаджеты">
+<div class="product-visual tech"><img loading="lazy" decoding="async" class="product-image" src="./assets/catalog/minecraft-mouse-pad.webp" alt="Коврик для мыши"></div>
+<div class="product-content"><h3>Коврик для мыши</h3><p>Компактный коврик с забавным принтом Майнкрафт.</p><div class="price"><span class="coin small" aria-hidden="true"></span><strong>30</strong> <small>стартикоинов</small></div></div></article></div></section></main>
+<footer class="footer"><div class="header-inner">Starty Shop <a href="#">Наверх ↑</a></div></footer></body></html>
