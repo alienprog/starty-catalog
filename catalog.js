@@ -33,7 +33,9 @@ for (const card of cards) {
   card.addEventListener('click', () => {
     photo.src = image.currentSrc || image.src;
     photo.alt = image.alt;
-    preview.setAttribute('aria-label', open.textContent);
+    preview.querySelector('h2').textContent = open.textContent;
+    preview.querySelector('.price strong').textContent = card.querySelector('.price strong').textContent;
+    open.focus({preventScroll:true});
     preview.showModal();
   });
   title.replaceChildren(open);
