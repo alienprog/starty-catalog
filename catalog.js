@@ -19,3 +19,26 @@ chips.onclick = e => {
 query.oninput = filter;
 query.hidden = chips.hidden = false;
 filter();
+
+const preview = document.querySelector('#product-preview');
+const photo = preview.querySelector('img');
+for (const card of cards) {
+  const title = card.querySelector('h3');
+  const image = card.querySelector('.product-image');
+  const open = document.createElement('button');
+  open.type = 'button';
+  open.className = 'preview-trigger';
+  open.textContent = title.textContent;
+  open.setAttribute('aria-haspopup', 'dialog');
+  open.onclick = () => {
+    photo.src = image.currentSrc || image.src;
+    photo.alt = image.alt;
+    preview.setAttribute('aria-label', open.textContent);
+    preview.showModal();
+  };
+  title.replaceChildren(open);
+}
+preview.querySelector('button').onclick = () => preview.close();
+preview.onclick = event => {
+  if (event.target === preview) preview.close();
+};
