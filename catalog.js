@@ -30,12 +30,12 @@ for (const card of cards) {
   open.className = 'preview-trigger';
   open.textContent = title.textContent;
   open.setAttribute('aria-haspopup', 'dialog');
-  open.onclick = () => {
+  card.addEventListener('click', () => {
     photo.src = image.currentSrc || image.src;
     photo.alt = image.alt;
     preview.setAttribute('aria-label', open.textContent);
     preview.showModal();
-  };
+  });
   title.replaceChildren(open);
 }
 preview.querySelector('button').onclick = () => preview.close();
