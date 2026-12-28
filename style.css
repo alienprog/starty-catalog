@@ -794,3 +794,10 @@ html:has(#product-preview[open]) { overflow: hidden; }
 #product-preview img { display: block; width: min(92vw, 780px); height: auto; max-height: min(80dvh, calc(100dvh - 106px), 900px); object-fit: contain; filter: drop-shadow(0 10px 24px #080a2466); }
 #product-preview button { position: absolute; right: 0; bottom: calc(100% + 4px); z-index: 1; width: 40px; height: 40px; border: none; border-radius: 50%; color: var(--ink); background: white; font: 28px/1 Arial,sans-serif; }
 #product-preview button:hover { background: var(--lime); }
+
+.footer-bottom, .footer-bottom a, .footer-units > span {color:#a5a7af}
+@media (min-width:681px) and (max-width:900px) {
+  .footer-main {grid-template-columns:1fr 180px;gap:24px}
+  .footer-unit-grid {column-gap:12px}
+  .footer-bottom {margin-top:30px}
+}
