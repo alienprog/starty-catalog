@@ -9,7 +9,7 @@ function filter(){
     card.hidden = (category !== 'Все' && category !== card.dataset.category) || !normalize(card.textContent).includes(normalize(query.value));
     if(!card.hidden) count++;
   }
-  document.querySelector('[role=status]').textContent = count ? 'Найдено наград: ' + count : 'Ничего не найдено. Измените запрос или категорию.';
+  document.querySelector('[role=status]').textContent = count ? '' : 'Ничего не найдено. Измените запрос или категорию.';
 }
 chips.onclick = e => {
   if(!e.target.matches('button')) return;

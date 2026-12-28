@@ -31,10 +31,10 @@ function mountGame() {
   const dangerCoinImage = new Image();
   const pillarImage = new Image();
   const backgroundImage = new Image();
-  robotImage.src = './assets/game-robot-cape-2d.png';
-  coinImage.src = './assets/starty-coin-2d.png';
-  dangerCoinImage.src = './assets/game-coin-danger.png';
-  pillarImage.src = './assets/game-stone-pillar.png';
+  robotImage.src = './assets/game-robot-cape-2d.webp';
+  coinImage.src = './assets/starty-coin-2d.webp';
+  dangerCoinImage.src = './assets/game-coin-danger.webp';
+  pillarImage.src = './assets/game-stone-pillar.webp';
   backgroundImage.src = './assets/game-sky-background.jpg';
   const world = { running: false, score: 0, green: 0, red: 0, runId: null, robotY: 250, velocity: 0, obstacles: [], spawnIn: .7, spawnCount: 0, lastTime: 0, frame: 0 };
 

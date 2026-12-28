@@ -42,7 +42,7 @@ h1, h2, h3 { font-weight: 700; }
 .button.wide { width: 100%; }
 .button.compact { min-height: 40px; padding: 0 15px; font-size: 14px; border-radius: 12px; }
 .button.disabled, .button:disabled { color: #8c8c98; background: #efeff2; border-color: transparent; box-shadow: none; }
-.coin { width: 26px; height: 26px; display: inline-block; flex: 0 0 auto; color: transparent; background: url('./assets/starty-coin-2d.png') center / contain no-repeat; font-size: 0; font-style: normal; }
+.coin { width: 26px; height: 26px; display: inline-block; flex: 0 0 auto; color: transparent; background: url('./assets/starty-coin-2d.webp') center / contain no-repeat; font-size: 0; font-style: normal; }
 .coin.small { width: 20px; height: 20px; }
 .coin.large { width: 52px; height: 52px; background-image: url('./assets/starty-coin-3d.png'); filter: drop-shadow(0 8px 12px rgba(4, 7, 33, .28)); }
 
@@ -52,7 +52,7 @@ h1, h2, h3 { font-weight: 700; }
 .login-brand-content { height: 100%; min-height: inherit; max-width: 800px; margin-left: auto; padding: 48px 72px; position: relative; display: flex; flex-direction: column; isolation: isolate; }
 .login-brand-panel .logo { width: 320px; height: 110px; position: relative; z-index: 3; }
 .login-brand-panel .logo img { width: 310px; filter: drop-shadow(0 10px 22px rgba(4, 7, 33, .2)); }
-.login-brand-panel .logo::after { width: 310px; aspect-ratio: 2138 / 736; position: absolute; left: 0; top: 50%; background: #f3f5ff; clip-path: inset(72% 12% 0 42%); content: ""; pointer-events: none; transform: translateY(-50%); -webkit-mask: url('./assets/starty-shop-logo-v3.png') left top / 100% 100% no-repeat; mask: url('./assets/starty-shop-logo-v3.png') left top / 100% 100% no-repeat; }
+.login-brand-panel .logo::after { width: 310px; aspect-ratio: 2138 / 736; position: absolute; left: 0; top: 50%; background: #f3f5ff; clip-path: inset(72% 12% 0 42%); content: ""; pointer-events: none; transform: translateY(-50%); -webkit-mask: url('./assets/starty-shop-logo-v3.webp') left top / 100% 100% no-repeat; mask: url('./assets/starty-shop-logo-v3.webp') left top / 100% 100% no-repeat; }
 .login-message { margin: auto 0; position: relative; z-index: 2; font-family: "Jura", "Trebuchet MS", sans-serif; }
 .login-message h1 { max-width: 640px; margin: 18px 0 22px; font-size: clamp(48px, 5vw, 78px); line-height: .98; letter-spacing: -.06em; }
 .login-message h1 em { color: var(--lime); font-style: normal; }
@@ -117,14 +117,14 @@ input:focus, select:focus { border-color: var(--purple); outline: 3px solid rgba
 .hero-copy h1 em { color: var(--lime); font-style: normal; }
 .hero-copy p { color: rgba(255,255,255,.78); }
 .guest-hero .hero-copy p { max-width: 650px; font-size: 17px; }
-.student-hero::before { position: absolute; inset: -60px; z-index: -1; content: ""; opacity: .038; background-image: url('./assets/starty-coin-2d.png'); background-position: 12px 4px; background-size: 120px 120px; transform: rotate(-7deg) scale(1.08); -webkit-mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,.2) 32%, #000 100%); mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,.2) 32%, #000 100%); }
+.student-hero::before { position: absolute; inset: -60px; z-index: -1; content: ""; opacity: .038; background-image: url('./assets/starty-coin-2d.webp'); background-position: 12px 4px; background-size: 120px 120px; transform: rotate(-7deg) scale(1.08); -webkit-mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,.2) 32%, #000 100%); mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,.2) 32%, #000 100%); }
 .guest-hero-actions { margin-top: 24px; display: flex; gap: 10px; }
 .guest-mascot { max-width: 390px; }
 .guest-catalog-note { color: var(--muted); font-size: 13px; font-weight: 600; }
 .hero-mascot { width: 100%; max-width: 360px; margin-left: auto; position: relative; z-index: 2; }
 .hero-mascot::before { width: 78%; height: 28px; position: absolute; left: 11%; bottom: 5px; z-index: -1; content: ""; background: radial-gradient(ellipse, rgba(126,235,17,.3), rgba(126,235,17,0) 70%); filter: blur(2px); }
 .hero-mascot > .hero-robot { width: 100%; height: 300px; display: block; position: relative; z-index: 2; object-fit: contain; object-position: center bottom; filter: drop-shadow(0 22px 24px rgba(4, 7, 33, .34)); }
-.flying-coin { position: absolute; z-index: 3; display: block; background: url('./assets/starty-coin-2d.png') center / contain no-repeat; filter: drop-shadow(0 11px 13px rgba(4,7,33,.3)); pointer-events: none; animation: hero-coin-float 4.8s ease-in-out infinite; }
+.flying-coin { position: absolute; z-index: 3; display: block; background: url('./assets/starty-coin-2d.webp') center / contain no-repeat; filter: drop-shadow(0 11px 13px rgba(4,7,33,.3)); pointer-events: none; animation: hero-coin-float 4.8s ease-in-out infinite; }
 .flying-coin-a { width: 58px; height: 58px; left: -28px; top: 54px; animation-delay: -.8s; }
 .flying-coin-b { width: 42px; height: 42px; right: 5px; top: 12px; animation-delay: -2.6s; animation-duration: 5.6s; }
 .flying-coin-c { width: 34px; height: 34px; right: -34px; bottom: 70px; opacity: .78; animation-delay: -1.7s; animation-duration: 4.2s; }
@@ -213,7 +213,7 @@ input:focus, select:focus { border-color: var(--purple); outline: 3px solid rgba
 /* How to earn */
 .earn-page { background: var(--cream); }
 .earn-hero { min-height: 390px; padding: 58px max(24px, calc((100vw - 1192px)/2)); position: relative; overflow: hidden; display: grid; grid-template-columns: 1fr minmax(400px, 500px); align-items: center; gap: 36px; color: #fff; background: linear-gradient(135deg, #171b53, #30358d); isolation: isolate; }
-.earn-hero::before { position: absolute; inset: -70px; z-index: -1; content: ""; opacity: .045; background-image: url('./assets/starty-coin-2d.png'); background-position: 18px 8px; background-size: 118px 118px; transform: rotate(-7deg) scale(1.08); -webkit-mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,.24) 38%, #000 100%); mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,.24) 38%, #000 100%); }
+.earn-hero::before { position: absolute; inset: -70px; z-index: -1; content: ""; opacity: .045; background-image: url('./assets/starty-coin-2d.webp'); background-position: 18px 8px; background-size: 118px 118px; transform: rotate(-7deg) scale(1.08); -webkit-mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,.24) 38%, #000 100%); mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,.24) 38%, #000 100%); }
 .earn-hero::after { width: 520px; height: 520px; position: absolute; right: -110px; top: -250px; z-index: -1; border: 1px solid rgba(255,255,255,.18); border-radius: 50%; box-shadow: 0 0 0 65px rgba(255,255,255,.035), 0 0 0 130px rgba(255,255,255,.025); content: ""; }
 .earn-hero h1 { margin: 13px 0 18px; font-size: clamp(46px, 5vw, 70px); line-height: .98; letter-spacing: -.055em; }
 .earn-hero h1 em { color: var(--lime); font-style: normal; }
@@ -811,4 +811,45 @@ html:has(#product-preview[open]) { overflow: hidden; }
   .footer-main {grid-template-columns:1fr 180px;gap:24px}
   .footer-unit-grid {column-gap:12px}
   .footer-bottom {margin-top:30px}
+}
+
+[role=status]:empty { display: none; }
+.chips { margin-bottom: 18px; }
+@media (max-width:680px) {
+  .site-header .header-inner { min-height: 60px; padding-inline: 14px; gap: 8px; }
+  .site-header .logo, .site-header .logo img { width: clamp(110px, 36vw, 165px); height: auto; flex-basis: auto; }
+  .header-inner .button { padding: 0 14px; min-height: 44px; font-size: 14px; }
+  .guest-hero { padding: 22px 16px; gap: 12px; }
+  .hero-copy h1 { font-size: clamp(26px, 7.7vw, 36px); line-height: 1.08; }
+  .guest-hero .hero-copy p { margin: 0; line-height: 1.4; }
+  .guest-hero .hero-mascot { margin: 0 auto; }
+  .hero-mascot > .hero-robot { height: clamp(118px, 35vw, 175px); }
+  .catalog { padding: 24px 12px 36px; }
+  #catalog { scroll-margin-top: 60px; }
+  #catalog .catalog-head { gap: 14px; margin-bottom: 8px; align-items: stretch; }
+  #catalog input { max-width: none; font-size: 16px; min-height: 46px; }
+  .catalog-head h2 { font-size: 28px; margin: 0; }
+  .chips { padding: 5px 0; gap: 6px; margin-bottom: 12px; }
+  .chip { font-size: 14px; padding-inline: 14px; min-height: 44px; }
+  .product-card { border-radius: 16px; }
+  .product-visual { aspect-ratio: 1; }
+  .product-image { padding: 7px; }
+  .product-content { grid-template-rows: 1fr auto; min-height: 98px; padding: 10px; }
+  .product-content h3 { min-height: 0; font-size: clamp(14px, 3.9vw, 17px); margin-bottom: 6px; }
+  .price { min-height: 28px; gap: 6px; }
+  .price strong { font-size: 19px; }
+  .product-panel button { flex-basis: 44px; height: 44px; }
+  .footer-primary a,.footer-unit-grid a,.footer-bottom a { padding-block: 7px; display: inline-block; }
+  .footer-socials a { width: 44px; height: 44px; }
+  .game-toolbar .button, .game-controls .game-flap { min-height: 46px; font-size: 16px; }
+  .game-controls .game-flap { flex-basis: 100%; }
+  .game-toolbar > div { grid-template-columns: 1fr; }
+  .game-toolbar > div span { font-size: 12px; }
+}
+@media (hover:none) {
+  .product-card:hover,.product-card:hover .product-image { transform: none; }
+}
+@media (orientation:landscape) and (max-height:500px) {
+  .game-page:has(#game-start:disabled) .game-stage { position: fixed; inset: 0; z-index: 99; width: 100%; height: 100dvh; }
+  .game-page:has(#game-start:disabled) .game-stage canvas { object-fit: contain; }
 }
