@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starty Shop</title><link rel="icon" href="./assets/starty-coin-2d.png">
+<link rel="stylesheet" href="./style.css"><script defer src="./game.js"></script><style>
+.game-page{max-width:1060px;margin:auto;padding:clamp(12px,3vw,32px)}
+.game-heading{margin-bottom:18px}.game-heading h1{font-size:clamp(25px,4vw,40px)}
+.game-toolbar{grid-template-columns:repeat(2,1fr)}
+.game-stage,.game-stage canvas{min-height:0;aspect-ratio:960/520}
+.game-message{pointer-events:none;padding:12px}
+.game-flap{touch-action:manipulation}
+@media(max-width:680px){.game-message{width:55%;left:62%;font-size:12px}.game-message strong{font-size:16px}.game-heading{gap:4px}}
+</style></head>
+<body><header class="site-header"><div class="header-inner">
+<a href="./index.html" class="logo"><img src="./assets/starty-shop-logo-v3.png" alt="Starty Shop"></a>
+<a href="./index.html#catalog" class="button secondary">К наградам</a></div></header>
+
+<main class="game-page">
+<section class="game-heading"><div><span class="kicker">STARTY GAME</span><h1>Лети за стартикоинами!</h1>
+<p>Тренировка без начислений на баланс. Зелёная монета даёт 1 очко, красная отнимает 1.</p></div></section>
+<section class="game-card">
+<div class="game-toolbar"><div><span>В полёте</span><strong id="game-score">0</strong></div><div><span>Рекорд на устройстве</span><strong id="best">0</strong></div>
+<button class="button primary" id="game-start">Начать игру</button></div>
+<div class="game-stage"><canvas id="starty-game" width="960" height="520" aria-label="Полёт робота между колоннами"></canvas>
+<div class="game-message" id="game-message" role="status"><strong>Готов к полёту?</strong><span>Коснись поля или нажми пробел</span></div></div>
+<div class="game-controls"><button class="game-flap" id="game-flap">↑ Взлететь</button><p><kbd>Пробел</kbd> или касание экрана</p>
+<div class="game-coin-legend"><span><img src="./assets/starty-coin-2d.png" alt="Зелёная монета">+1</span><span><img src="./assets/game-coin-danger.png" alt="Красная монета">−1</span></div></div>
+</section></main></body></html>
